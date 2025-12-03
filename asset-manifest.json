@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Portfolio-management/static/css/main.4c7adb50.css",
+    "main.js": "/Portfolio-management/static/js/main.855d6d5f.js",
+    "index.html": "/Portfolio-management/index.html",
+    "main.4c7adb50.css.map": "/Portfolio-management/static/css/main.4c7adb50.css.map",
+    "main.855d6d5f.js.map": "/Portfolio-management/static/js/main.855d6d5f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c7adb50.css",
+    "static/js/main.855d6d5f.js"
+  ]
+}
